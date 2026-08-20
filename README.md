@@ -4,7 +4,8 @@ An end-to-end data analytics project exploring customer shopping behavior using 
 
 ## Dashboard Preview
 
-![Dashboard Screenshot](./screenshots/dashboard.png)
+<img width="1288" height="697" alt="image" src="https://github.com/user-attachments/assets/b966e408-0ab5-42ac-8d2d-f56ace26cac9" />
+
 
 ## Project Overview
 
